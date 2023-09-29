@@ -1,5 +1,11 @@
 ****Welcome to the Ingenieria-de-Requisitos wiki!****
 
+SRS
+
+Revisión realizada a Grupo 8: https://campusuccedu-my.sharepoint.com/:x:/g/personal/nicolas_delgadop_campusucc_edu_co/EagrEMERBYVAqe72M-hx0i4B63b_1VAAfFuv-o5Vbl-WPQ?e=NhgGG3
+
+Revisión recibida de Grupo 9: https://campusuccedu-my.sharepoint.com/:x:/g/personal/nicolas_delgadop_campusucc_edu_co/EdFGLe6ykTREndsMrLmY5fUBxxObJn6xUJfO_sk6EOS7Sw?e=beqlc9
+
 Aquí se encuentran los diagramas de clases de los dos enunciados propuestos en clase.
 
 Diagrama 1: https://campusuccedu-my.sharepoint.com/:u:/g/personal/nicolas_delgadop_campusucc_edu_co/EYwOFgvPsP1Fih6AQjW6XUwBEuoisV_HJix8-d4gvth38A?e=YTHrLx
